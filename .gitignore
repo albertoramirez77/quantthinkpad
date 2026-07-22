@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Personal watchlist data — don't publish your saved trade levels
+watchlist.json
+
+# Streamlit local cache/secrets (config.toml theme is intentionally tracked)
+.streamlit/secrets.toml
+
+.DS_Store
